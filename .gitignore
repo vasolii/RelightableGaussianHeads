@@ -1,0 +1,24 @@
+# python
+__pycache__/
+*.pyc
+*.egg-info/
+
+# outputs / data / weights
+outputs/
+output/
+data/
+*.pth
+*.pt
+*.chkp
+*.pkl
+*.npz
+*.mp4
+*.ply
+*.obj
+
+# logs / editors
+wandb/
+runs/
+.vscode/
+.idea/
+.env
