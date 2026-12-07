@@ -6,7 +6,7 @@ Diploma thesis, School of Electrical and Computer Engineering, Aristotle Univers
 Supervisor: Prof. A. Delopoulos<br>
 Co-supervisor: A. Karakottas
 
-https://github.com/user-attachments/assets/0f911ce2-e96f-4f44-ae47-a7726c22a412
+https://github.com/user-attachments/assets/6789e610-6bf7-4ed9-b1bf-60a1fe4f3cf8
 
 *Subject 306 of NeRSemble: novel view synthesis, self-reenactment, decomposition (left to right: ground truth, render, albedo, indirect light, specular, normals) and relighting with environment maps and point lights.*
 
